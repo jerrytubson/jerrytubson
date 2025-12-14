@@ -1,10 +1,3 @@
-## Hi there 👋
-
-<!--
-**jerrytubson/jerrytubson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-# 👋 Hi, I’m a Cybersecurity Enthusiast
-
 # 👋 Hi, I’m a Cybersecurity Enthusiast
 
 I am focused on **penetration testing with a strong defensive mindset**.
